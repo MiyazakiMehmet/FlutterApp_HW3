@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283300233550",
+    "project_id": "assignment3-30f90",
+    "storage_bucket": "assignment3-30f90.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283300233550:android:4264c3a386a334ff48de1f",
+        "android_client_info": {
+          "package_name": "com.example.hilmi_sungur_assignment3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3S7rYC6nY5MVFf73pP4WkXmHCM1ay8Ek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
